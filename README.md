@@ -11,6 +11,10 @@ ichige の個人ホームページ。Web制作とGitHubの学習を兼ねて制�
 
 GitHub Pages で公開しています。
 
+- トップ（丁寧な生活）: https://yuya0421.github.io/
+- 社労士ドリップクエスト: https://yuya0421.github.io/sharoushi-quest/
+- コーヒーノート: https://yuya0421.github.io/coffee-note/
+
 ## メモ
 
 将来的に、作ったものを販売できるページに育てる予定。
